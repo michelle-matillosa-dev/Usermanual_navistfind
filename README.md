@@ -1,1 +1,1 @@
-# Usermanual_navistfind
+# Designed a comprehensive user manual for the NavistFind lost-and-found system using Canva. The manual covers step-by-step instructions for item reporting, AR navigation, and admin management — crafted with clear visuals, icons, and layouts to ensure ease of use for all campus users.
